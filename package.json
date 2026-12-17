@@ -1,0 +1,21 @@
+{
+  "name": "job-debutant",
+  "version": "1.0.0",
+  "description": "Plateforme de recherche d'offres d'emploi Débutant Accepté propulsée par l'API France Travail",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "france-travail",
+    "emploi",
+    "debutant-accepte",
+    "premier-job",
+    "recrutement"
+  ],
+  "author": "",
+  "license": "MIT"
+}

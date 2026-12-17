@@ -1,0 +1,21 @@
+services:
+  job-debutant:
+    build: .
+    container_name: job_debutant_app
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3500:3500"
+    environment:
+      - NODE_ENV=production
+      - PORT=3500
+      - HOST=0.0.0.0
+      - FT_CLIENT_ID=${FT_CLIENT_ID:-}
+      - FT_CLIENT_SECRET=${FT_CLIENT_SECRET:-}
+      - MAINTENANCE_MODE=${MAINTENANCE_MODE:-true}
+      - MAINTENANCE_MESSAGE=${MAINTENANCE_MESSAGE:-L’API France Travail est temporairement suspendue. Les offres affichées proviennent du cache local.}
+    volumes:
+      - ./data:/app/data
+    deploy:
+      resources:
+        limits:
+          memory: 128M

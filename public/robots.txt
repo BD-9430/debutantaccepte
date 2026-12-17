@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+
+# DébutantAccepté.fr - Protection des données
+# Conformité Licence France Travail : Le scraping ou moissonnage automatisé de l'API interne est strictement interdit.
